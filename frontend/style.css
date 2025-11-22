@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background:#f2f2f2; }
+.container { max-width: 800px; margin: 20px auto; padding:20px; background:#fff; border-radius:5px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+input, button { padding:10px; margin:5px 0; width: 100%; }
+table { width:100%; border-collapse: collapse; margin-top:20px;}
+th, td { border:1px solid #ddd; padding:8px; text-align:left; }
+th { background:#f4f4f4; }
+button { cursor:pointer; background:#36A2EB; color:#fff; border:none; border-radius:3px; }
+button:hover { opacity:0.8; }
